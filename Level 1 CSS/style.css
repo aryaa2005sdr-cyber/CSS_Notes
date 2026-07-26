@@ -1,0 +1,124 @@
+/* h1 {
+    color:green;
+}
+
+p{
+    color:rgb(0, 255, 64);
+}
+
+button{
+    color:rgb(42, 165, 85);
+    background-color:white;
+}
+
+body{
+    background-color:#4287f5 ;
+} */
+
+
+/* *{
+    color:blue;
+}
+
+#headingone {
+    color:yellow;
+}
+
+button{
+    color:brown;
+}
+
+#headingtwo{
+    color:chocolate;
+}
+
+.myClass{
+    color:magenta;
+} */
+
+
+
+
+
+/* #box{ */
+    /* color:white; */
+    /* background-color:blue; */
+    /*This is a comment*/
+/* } */
+
+/* .heading{
+    color:red;
+} */
+
+
+/* h1,h2,h3 {
+    color:red;
+}
+
+button{
+    background-color:green;
+} */
+
+
+
+/* #h1{
+    font-weight: 100;
+}
+
+
+a {
+    text-decoration:none;
+}
+
+#h2{
+    font-weight: 250;
+}
+
+#h3{
+    font-weight : 600;
+}
+
+#h4{
+    font-weight: 900;
+} */
+
+/* #one{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#two{
+    font-family:'Segoe UI';
+} */
+
+/* 
+#one {
+    font-size: 25px;
+    line-height: normal;
+    text-transform: capitalize;
+}
+
+#two {
+    font-size: 10px;
+}
+
+#three {
+    font-size: 1px;
+} */
+
+
+*{
+    font-family: times new roman;
+}
+
+
+h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+
+#outer{
+    font-size: 25px;
+}
+#inner{
+    font-size: 10px;
+}

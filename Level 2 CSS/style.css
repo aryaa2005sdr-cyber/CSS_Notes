@@ -1,0 +1,138 @@
+/* div{
+    height: 100px;
+    background-color: pink;
+    width:100px;
+    /* border-width: 2px;
+    border-style: solid;
+    border-color: brown; */
+    /* border:2px solid brown; */
+    /* text-align: left; */
+    /* padding-left:25px;
+    padding-right:25px;
+    padding-bottom:25px; */
+    /* border-radius: 25%; */
+    /* padding:25px;
+    margin:25px; */
+/*} */
+
+/* h1{
+    width:200px;
+    height:50px;
+    background-color: aquamarine;
+    /* border-width: 3px;
+    border-style: dashed;
+    border-color: black; */
+   /* border: 3px dashed black;
+    text-align:center;
+} */
+
+/* div{
+    height : 100px;
+    width : 100px;
+    background-color: green;
+    border-radius:50%;
+} */
+
+
+/* *{
+    padding: 0;
+    margin: 0;
+    color:white;
+}
+
+#Navbar{
+    height: 60px;
+    background-color: #0f1111;
+}
+
+button{
+    background-color: #f08804;
+}
+
+#logo {
+    color:#f08804;
+    font-size:25px;
+}
+
+a{
+    margin-right:200px;
+} */
+
+ /* div{
+    width:100px;
+    height:100px;
+    margin:25px;
+    padding:25px;
+    display:inline-block;    //When an element is set inline, we are not able to set the margin of it very properly hence we use inline-block property.
+    background-color:rgba(255,0,0,0.5) ;
+} */
+
+/* #box2{
+    visibility: hidden;
+}  */
+
+
+/* #box1{
+    background-color: rgba(0,0,255,0.5);
+}
+
+#box2{
+    background-color: rgba(0,0,255,0.75);
+}
+
+#box3{
+    background-color: rgba(0,0,255,1);
+} */
+
+
+ *{
+    padding: 0;
+    margin: 0;
+    color:white;
+}
+
+#Navbar{
+    height: 60px;
+    background-color: #0f1111;
+}
+
+button{
+    background-color: #f08804;
+}
+
+#logo {
+    color:#f08804;
+    font-size:25px;
+}
+
+a{
+    margin-right:200px;
+}
+
+.ContentBox{
+    height:100px;
+    width:100px;
+    border: 2px solid black;
+    display:inline-block;
+} 
+
+ #content{
+    height:650px;
+}
+
+footer{
+    background-color: #0f1111;
+    color:white;
+    text-align: center;
+} 
+
+
+
+
+
+
+
+
+
+
+
